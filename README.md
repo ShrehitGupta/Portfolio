@@ -2,15 +2,49 @@
 **Phone No.:** +91 - 8123957600 ||
 **Email:** _shrehit@gmail.com_
 
-### Career Objective: 
-To pursue a challenging and growth-oriented career in the field of technical writing, where I can contribute my knowledge, experience, and analytical skills to achieve the best for the organization and my individual growth.
-### Experience
-#### Total Experience: 11 years
+## About Me 
+I’m a Technical Writer and Documentation Lead with 11+ years of experience transforming complex technical systems into clear, accessible, and user-friendly content. My career has spanned industries such as renewable energy, aviation, industrial machinery, automation, and software, giving me a unique understanding of both engineering depth and user needs. <br>
 
-**Current Position:** Associate Manager <br>
-**Organization:** Siemens Gamesa Renewable Power Pvt Ltd <br>
-**Location:** Bangalore<br>
-**Related Experience:** 3 years 7 months (March 2022 to till Date)<br>
+Today, as an Associate Manager, I lead documentation strategy, mentor writers, and ensure documentation quality aligns with product delivery and customer expectations. I work closely with cross-functional teams and Agile squads to ensure documentation isn't an afterthought — but a core product capability.<br>
+
+What drives me is clarity, accuracy, and ownership — whether I’m writing a user guide, facilitating a Scrum session, reviewing content, or improving documentation processes. <br>
+
+### Areas of strength:
+- Technical & user documentation
+- Agile documentation workflows
+- Peer reviews & quality governance
+- Simplified Technical English & MSTP
+- Cross-functional collaboration
+- Process improvement & team mentorship
+
+📌 Continuous learning, curiosity, and user empathy shape how I work.
+📌 Good documentation is not just content — it’s part of product experience.
+
+If you’re building documentation systems, scaling content teams, or exploring ways to make tech more usable, I’d love to connect.
+
+Beyond writing, I contribute to documentation strategy, Agile collaboration, quality improvement processes, and mentoring documentation teams.
+
+My work focuses on:
+
+Making complex systems easy to understand
+
+Ensuring documentation aligns with evolving product development
+
+Driving consistency through standards
+
+Building scalable documentation processes
+
+My portfolio reflects not just what I’ve written, but how I’ve helped shape documentation culture and execution within product teams.
+
+🔹 Career Timeline Summary (Presentation Slide)
+
+Slide Title: Career Growth & Learning Journey
+
+Role	Organization	Key Focus	Key Learnings
+Associate Manager (Current)	Siemens Gamesa Renewable Power Pvt. Ltd.	SCADA & renewable energy documentation, Agile leadership, mentoring writers	Servant leadership, scalable documentation processes, quality governance
+Associate	Sahajanand Technologies Pvt. Ltd.	Manuals for laser machines & 3D printers, DCR processes, marketing documentation	Cross-functional impact, integrating documentation across product lifecycle
+Technical Author II	GGS Information Services	Diesel engine parts catalogues & SBOMs, illustrations, automation for workflows	Efficiency improvement, structured content system thinking, mentoring
+Consultant (Tech Author)	Capgemini	Aircraft maintenance documents using iSpec2200 & STE	Foundation in standards-based documentation & quality discipline
 
 #### Responsibilities
 - Creating and revising user documentation for SCADA based Wind turbine operating software (WPS) using MS-Word and XMetal Editor while adhering to the company’s quality standards.
